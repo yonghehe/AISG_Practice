@@ -1,0 +1,26 @@
+file_path: './data/regression_bonus_practice_data.csv'
+target_column: final_test #y
+val_test_size: 0.2
+val_size: 0.5
+param_grid: # hyperparameters
+  regressor__alpha: [0.1, 1, 10, 100, 1000] # MLR
+  regressor__fit_intercept: [True, False]
+  regressor__n_neighbors: [2,3,4,5,6,7,8,9,10] # KNN
+  regressor__p: [1,2,3,4] 
+cv: 5
+scoring: r2
+numerical_features:
+  - number_of_siblings
+  - n_male
+  - n_female
+  - age
+  - hours_per_week
+  - attendance_rate
+  - sleeping_hours
+nominal_features:
+  - direct_admission
+  - CCA
+  - learning_style
+  - gender
+  - tuition
+  - mode_of_transport
